@@ -1,7 +1,7 @@
 import { Header } from "../../components/header"
 import { Input } from "../../components/input"
 import { useState, SubmitEvent, useEffect} from "react"
-import { FiTrash, FiLink } from "react-icons/fi"
+import { FiTrash } from "react-icons/fi"
 import { db } from "../../services/firebaseConnection"
 import { addDoc, collection, onSnapshot, query, orderBy, doc, deleteDoc } from "firebase/firestore"
 
