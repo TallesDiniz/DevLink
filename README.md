@@ -7,6 +7,7 @@ A **Linktree-inspired** web application that allows users to create, manage, and
 ## 📋 Table of Contents
 
 - [About](#about)
+- [Demo](#demo)
 - [Features](#features)
 - [Tech Stack](#tech-stack)
 - [Getting Started](#getting-started)
@@ -20,6 +21,14 @@ A **Linktree-inspired** web application that allows users to create, manage, and
 ## 📖 About
 
 **DevDiniz** is a personal link management platform inspired by Linktree. Users can add, edit, and organize their social media profiles, portfolios, and any other links — all accessible from a single shareable page.
+
+---
+
+## 🌐 Demo
+
+The application is live and deployed on Vercel:
+
+**➡️ [https://dev-diniz-swart.vercel.app/](https://dev-diniz-swart.vercel.app/)**
 
 ---
 
@@ -144,3 +153,4 @@ Contributions are welcome! Feel free to open an issue or submit a pull request.
 
 Made by **Talles Diniz**
 
+[![GitHub](https://img.shields.io/badge/GitHub-TallesDiniz-181717?style=flat&logo=github)](https://github.com/TallesDiniz)
