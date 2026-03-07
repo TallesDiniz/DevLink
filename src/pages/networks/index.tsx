@@ -16,9 +16,9 @@ export function Networks() {
             getDoc(docRef)
             .then((snapshot) => {
                 if(snapshot.data() !== undefined){
-                    setGithub(snapshot.data()?.facebook)
+                    setGithub(snapshot.data()?.github)
                     setInstagram(snapshot.data()?.instagram)
-                    setLinkedin(snapshot.data()?.youtube)
+                    setLinkedin(snapshot.data()?.linkedin)
                 } 
             })
         }
@@ -56,7 +56,7 @@ export function Networks() {
                 <label className="text-white font-medium mt-2 mb-2">Link do Github</label>
                 <Input
                 type='url'
-                placeholder="Digite a url do Facebook"
+                placeholder="Digite a url do Github"
                 value={github}
                 onChange={(e) => setGithub(e.target.value)}
                 />
@@ -72,7 +72,7 @@ export function Networks() {
                 <label className="text-white font-medium mt-2 mb-2">Link do Linkedin</label>
                 <Input
                 type='url'
-                placeholder="Digite a url do Youtube"
+                placeholder="Digite a url do Linkedin"
                 value={linkedin}
                 onChange={(e) => setLinkedin(e.target.value)}
                 />
